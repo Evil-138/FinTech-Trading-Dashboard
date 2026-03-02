@@ -30,7 +30,7 @@ export default function Sidebar() {
     return (
         <motion.aside
             animate={{ width: sidebarCollapsed ? 72 : 240 }}
-            transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] as const }}
             className="relative flex flex-col h-screen bg-charcoal-900 border-r border-white/[0.06] shrink-0 overflow-hidden z-40"
         >
             {/* Logo */}

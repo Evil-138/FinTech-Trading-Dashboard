@@ -73,7 +73,7 @@ function TradeModal({
                 initial={{ scale: 0.95, y: 20 }}
                 animate={{ scale: 1, y: 0 }}
                 exit={{ scale: 0.95, y: 20 }}
-                transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+                transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] as const }}
                 className="glass rounded-2xl p-6 w-full max-w-lg shadow-card max-h-[90vh] overflow-y-auto"
             >
                 <div className="flex items-center justify-between mb-5">

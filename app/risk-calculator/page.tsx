@@ -86,7 +86,7 @@ function ResultCard({
         <motion.div
             initial={{ opacity: 0, scale: 0.95, y: 10 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
-            transition={{ delay, duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ delay, duration: 0.4, ease: [0.22, 1, 0.36, 1] as const }}
             className={cn(
                 'rounded-2xl p-4 bg-gradient-to-br border',
                 colorMap[color] ?? colorMap.blue
@@ -138,7 +138,7 @@ export default function RiskCalculatorPage() {
                 <motion.div
                     initial={{ opacity: 0, x: -20 }}
                     animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: 0.15, duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ delay: 0.15, duration: 0.45, ease: [0.22, 1, 0.36, 1] as const }}
                 >
                     <GlassCard hover={false} className="space-y-4">
                         <div className="flex items-center gap-2 mb-2">
@@ -232,7 +232,7 @@ export default function RiskCalculatorPage() {
                 <motion.div
                     initial={{ opacity: 0, x: 20 }}
                     animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: 0.25, duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+                    transition={{ delay: 0.25, duration: 0.45, ease: [0.22, 1, 0.36, 1] as const }}
                     className="space-y-4"
                 >
                     <GlassCard hover={false}>

@@ -26,7 +26,7 @@ const stagger = {
 
 const item = {
     hidden: { opacity: 0, y: 20 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.45, ease: [0.22, 1, 0.36, 1] } },
+    show: { opacity: 1, y: 0, transition: { duration: 0.45, ease: [0.22, 1, 0.36, 1] as const } },
 };
 
 function StatCard({
@@ -247,7 +247,7 @@ export default function DashboardPage() {
                 className="grid grid-cols-2 lg:grid-cols-4 gap-4"
             >
                 <motion.div variants={item}>
-                    <StatCard label="Total Trades" value={stats.totalTrades} decimals={0} icon={Activity} delay={0.1} color="blue" />
+                    <StatCard label="Total Trades" value={stats.totalTrades} icon={Activity} delay={0.1} color="blue" />
                 </motion.div>
                 <motion.div variants={item}>
                     <StatCard label="Profit Factor" value={stats.profitFactor} suffix="x" icon={BarChart2} delay={0.15} color="green" />

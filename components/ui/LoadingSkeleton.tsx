@@ -4,11 +4,13 @@ import { cn } from '@/lib/utils';
 
 interface SkeletonProps {
     className?: string;
+    style?: React.CSSProperties;
 }
 
-export function Skeleton({ className }: SkeletonProps) {
+export function Skeleton({ className, style }: SkeletonProps) {
     return (
         <div
+            style={style}
             className={cn(
                 'skeleton rounded-lg bg-white/[0.04]',
                 className
